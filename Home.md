@@ -1,0 +1,21 @@
+# Målgrupp:
+Detta applikation ska främst bli använd utav elever. Det ska vara ett schema för dagen om vad man behöver göra. 
+
+# Funktioner:
+Man börjar med att välja en dag, t.ex Måndag. 
+När du har valt Måndag får du ett antal olika möjligheter som du kan planera din dag med.
+Måndag -> När ska du vakna? -> Har du skola? -> När börjar skolan? -> När går bussen? -> Vilka lektioner har du? -> När slutar du? -> När kommer du hem? -> Har du något att göra? -> Läxor, träning m.m -> När ska du sova? - End.
+Dessa olika val ska kunna kopieras till olika dagar för att få ett schema för hela veckan. På detta sätter kommer det bli väldigt lätt att veta hur hela dagen ser ut utan att memorera det.
+
+# Personas:
+Eric Jordan, 15 år gammal. En sportintresserad ung man som har problem med att sköta sitt skolarbete. Han bor i centrala Göteborg och han har nyligen fått väldigt mycket läxor samtidigt som han har fotbollsträning 4 gånger i veckan. Han är i behov utav ett hjälpmedel som kan hjälpa honom strukturera sin tid.
+
+Patrik Svensson, 21 år gammal. Patrik löser sina dagliga uppgifter på ganska bra sätt, dock blir han väldigt stressad eftersom han vill vara så organiserad som möjligt men han har inget bra sätt att schemalägga sina aktiviteter. Han spelar trumpet två gånger i veckan och spelar hemma 30 minuter varje dag. Han studerar även på högskola och bor i en studentlägenhet.
+
+# Scenarios:
+Inloggning:
+Det var en vanlig Torsdag eftermiddag då Patrik precis har kommit hem ifrån skolan och gjorde iordning mat. Han satte sig och åt, efter en timme kom han ihåg att han skulle åka och spela trumpet idag. Bussen gick om 10 minuter och han var tvungen att springa för att hinna med den. När han kom hem ifrån sin träning bestämde han sig för att han aldrig skulle glömma bort någonting igen. Då försökte han söka upp något som kunde hjälpa honom att strukturera sin tid. Han googlade “Dags schema” och hittade Dindag.se. Han öppnade sidan och såg inloggningsfunktionen. Han började med att skapa ett konto. Han klickade på “Registrera”. Där fick han skriva in: Namn, Efternamn; Användarnamn. E-mail, Lösenord. Han kunde även skriva in vart han studerade/jobbade om han ville, dock kände han inte att det var nödvändigt. Han valde “Skapa Konto” och fick sedan alternativ att välja dag och skapa sitt schema. 
+
+Skapa schema:
+Det var sista lektionen efter en lång Fredag då Eric frågade sin lärare vad han borde göra för att bli mer organiserad och komma ihåg att göra sina läxor. Hans lärare föreslog att han skulle söka på Google efter ett schema system. Detta är precis vad Eric gjorde. Han sökte på “Planera dag” och hittade DinDag.se. Han såg att man kunde skapa sitt eget schema och började med att välja dag. Han valde måndag och fick sedan en fråga vilken tid på morgonen han skulle vakna. Han skrev in 7:30 och klickade “lägg till tid”. Efter detta fick han en förslag om hans första aktivitet på dagen, om han hade skola eller inte. Det var ju en Måndag så självklart hade han det. Han valde “Ja” och fick sedan tidsalternativ på när skolan började/slutade och när hans buss gick till och ifrån skolan. Han fick alternativ att välja vilka lektioner han skulle ha, men han kände att han inte behövde denna funktionen för tillfället och bestämde sig för att skippa detta steg. Sedan fick han alternativ om aktiviteterna han skulle göra hemma. Den första var “Läxor” Detta tänkte Eric var perfekt eftersom det var precis det han behövde. Om två veckor skulle Eric läst klart sin bok “Shutter Island” samt skriva en uppsats om växthus effekten. Därför bestämde han sig för att skriva in “Läsa 30 sidor ur boken och skriva ett stycke till sin text”. På Måndag hade han ingen fotbollsträning så han behövde inte skriva in något i träningsdelen. Han skippade även “Sovtid” eftersom han inte hade någon bestämd tid då han går och lägger sig. Han tyckte denna app var väldigt intressant, han bestämde sig för att skriva in Tisdag också. Då såg han att det fanns en funktion för att importera tidigare gjorda scheman. Han införde sin Måndag då hans skoldag såg likadan ut. Dock hade han fotbollsträning på Tisdag så han valde “Aktivitet: Fotbollsträning” från klockan 18:30 till 20:00. Eric tyckte denna applikation fungerade bra och ska försöka börja använda den. Han skapade en inloggning.
+
